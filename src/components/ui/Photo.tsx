@@ -14,7 +14,13 @@ type Props = {
   showCredit?: boolean;
 };
 
-export function PhotoCredit({ photo, className = "" }: { photo: PhotoData; className?: string }) {
+export function PhotoCredit({
+  photo,
+  className = "",
+}: {
+  photo: PhotoData;
+  className?: string;
+}) {
   const text = creditText(photo);
   if (!photo.sourceUrl) return <span className={className}>{text}</span>;
   return (
@@ -57,7 +63,10 @@ export default function Photo({
           preserveAspectRatio="none"
           viewBox="0 0 400 300"
         >
-          <path d="M0 210 C 80 180, 160 240, 240 205 S 360 190, 400 215 V300 H0Z" fill="currentColor" />
+          <path
+            d="M0 210 C 80 180, 160 240, 240 205 S 360 190, 400 215 V300 H0Z"
+            fill="currentColor"
+          />
           <path
             d="M0 245 C 90 225, 170 270, 260 240 S 360 235, 400 250 V300 H0Z"
             fill="currentColor"
@@ -70,7 +79,9 @@ export default function Photo({
           </span>
         ) : null}
         {fallbackTitle ? (
-          <span className="relative mt-1 font-display text-2xl leading-tight">{fallbackTitle}</span>
+          <span className="relative mt-1 font-display text-2xl leading-tight">
+            {fallbackTitle}
+          </span>
         ) : null}
       </div>
     );
@@ -94,7 +105,11 @@ export default function Photo({
     <div className={`relative overflow-hidden bg-cream-200 ${className}`}>
       {photo.webpSrc ? (
         <picture>
-          <source srcSet={photo.webpSrc} type="image/webp" />
+          <source
+            srcSet={photo.webpSrcSet ?? photo.webpSrc}
+            sizes={photo.webpSrcSet ? sizes : undefined}
+            type="image/webp"
+          />
           {img}
         </picture>
       ) : (

@@ -42,6 +42,17 @@ describe("datos de lugares", () => {
     expect(getPhoto("no-existe")).toBeNull();
   });
 
+  it("la foto principal tiene versiones WebP livianas y todas existen en public", () => {
+    const ph = getPhoto("hero-home")!;
+    const archivos = ph.webpSrcSet!.split(", ").map((c) => c.split(" ")[0]);
+    expect(archivos).toHaveLength(3);
+    const publico = new URL("../../public/", import.meta.url);
+    const faltan = archivos.filter(
+      (a) => !existsSync(new URL(a.replace(/^.*?images\//, "images/"), publico)),
+    );
+    expect(faltan).toEqual([]);
+  });
+
   it("cada foto de Commons tiene sus archivos en public/images/commons", () => {
     const publico = new URL("../../public/", import.meta.url);
     const faltan = Object.entries(photos)

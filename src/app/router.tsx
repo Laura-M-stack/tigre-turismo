@@ -1,9 +1,11 @@
 import { lazy } from "react";
 import { createHashRouter } from "react-router-dom";
 
+// La portada se carga junto con la app: es la primera pantalla y así la foto principal aparece antes
+import Home from "../pages/Home";
+
 import AppLayout from "./layout/AppLayout";
 
-const Home = lazy(() => import("../pages/Home"));
 const QueHacer = lazy(() => import("../pages/QueHacer"));
 const LugarDetalle = lazy(() => import("../pages/LugarDetalle"));
 const Itinerario = lazy(() => import("../pages/Itinerario"));

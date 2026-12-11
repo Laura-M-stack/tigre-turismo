@@ -12,7 +12,9 @@ const NAV = [
 
 const navClass = ({ isActive }: { isActive: boolean }) =>
   `rounded-full px-3.5 py-2 text-[15px] transition-colors ${
-    isActive ? "bg-river-800/10 font-medium text-river-900" : "text-ink-soft hover:text-ink"
+    isActive
+      ? "bg-river-800/10 font-medium text-river-900"
+      : "text-ink-soft hover:text-ink"
   }`;
 
 function ItineraryPill({ onClick }: { onClick?: () => void }) {
@@ -23,7 +25,9 @@ function ItineraryPill({ onClick }: { onClick?: () => void }) {
       onClick={onClick}
       className={({ isActive }) =>
         `inline-flex h-10 items-center gap-2 rounded-full px-4 text-[15px] font-medium transition-colors ${
-          isActive ? "bg-river-900 text-white" : "bg-river-800 text-white hover:bg-river-900"
+          isActive
+            ? "bg-river-900 text-white"
+            : "bg-river-800 text-white hover:bg-river-900"
         }`
       }
     >
@@ -64,11 +68,14 @@ export default function Header() {
         Saltar al contenido
       </a>
       <div className="page-container flex h-16 items-center justify-between gap-4">
-        <Link to="/" onClick={close} className="flex items-baseline gap-2.5" aria-label="Tigre Turismo, inicio">
-          <span className="font-display text-2xl font-semibold text-river-900">Tigre</span>
+        <Link to="/" onClick={close} className="flex items-baseline gap-2.5">
+          <span className="font-display text-2xl font-semibold text-river-900">
+            Tigre
+          </span>
           <span className="hidden text-xs uppercase tracking-[0.14em] text-ink-soft sm:inline">
             Guía práctica · no oficial
           </span>
+          <span className="sr-only">, ir al inicio</span>
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex" aria-label="Principal">

@@ -16,6 +16,8 @@ export type Photo = {
   srcSet?: string;
   /** Solo para fotos locales: versión WebP generada con tools/webp. */
   webpSrc?: string;
+  /** Solo para fotos locales con versiones más chicas: srcset de los WebP. */
+  webpSrcSet?: string;
   author: string | null;
   license: string | null;
   licenseUrl: string | null;
@@ -30,6 +32,14 @@ const PHOTOS = catalog as Record<string, CatalogEntry>;
  * (WebP), así el sitio no depende de que Wikimedia responda para mostrarlas.
  */
 const LOCAL_SIZES = photoSizes as Record<string, number[]>;
+
+/**
+ * Fotos propias con versiones WebP más livianas (mismo nombre con -ancho), para que el celular no
+ * descargue la de ancho completo. full es el ancho del WebP original.
+ */
+const LOCAL_WEBP_SIZES: Record<string, { widths: number[]; full: number }> = {
+  "hero-home": { widths: [800, 1200], full: 1600 },
+};
 
 function commonsSlug(file: string) {
   return encodeURIComponent(file.replace(/ /g, "_"));
@@ -62,7 +72,14 @@ export function getPhoto(key: string | undefined | null): Photo | null {
   if (entry.local) {
     const src = `${baseUrl()}${entry.local}`;
     const webpSrc = `${baseUrl()}${entry.local.replace(/^images\//, "images/webp/").replace(/\.(jpe?g|png)$/i, ".webp")}`;
-    return { key, src, webpSrc, sourceUrl: null, ...credit };
+    const sizes = LOCAL_WEBP_SIZES[key];
+    const webpSrcSet = sizes
+      ? [
+          ...sizes.widths.map((w) => `${webpSrc.replace(/\.webp$/, `-${w}.webp`)} ${w}w`),
+          `${webpSrc} ${sizes.full}w`,
+        ].join(", ")
+      : undefined;
+    return { key, src, webpSrc, webpSrcSet, sourceUrl: null, ...credit };
   }
 
   if (!entry.file) return null;
