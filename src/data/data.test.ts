@@ -1,3 +1,5 @@
+/// <reference types="node" />
+
 import { existsSync } from "node:fs";
 
 import { describe, expect, it } from "vitest";
@@ -15,13 +17,17 @@ describe("datos de lugares", () => {
 
   it("toda clave de foto existe en photos.json", () => {
     const keys = new Set(Object.keys(photos));
-    const missing = places.flatMap((p) => p.photos.filter((k) => !keys.has(k)).map((k) => `${p.slug}:${k}`));
+    const missing = places.flatMap((p) =>
+      p.photos.filter((k) => !keys.has(k)).map((k) => `${p.slug}:${k}`),
+    );
     expect(missing).toEqual([]);
   });
 
   it("coordenadas dentro del partido de Tigre", () => {
     const out = places.filter(
-      (p) => p.lat !== undefined && (p.lat < -34.5 || p.lat > -34.2 || p.lng! < -58.75 || p.lng! > -58.4),
+      (p) =>
+        p.lat !== undefined &&
+        (p.lat < -34.5 || p.lat > -34.2 || p.lng! < -58.75 || p.lng! > -58.4),
     );
     expect(out.map((p) => p.slug)).toEqual([]);
   });
@@ -53,7 +59,9 @@ describe("datos de lugares", () => {
   });
 
   it("limpia autores que vienen como URL de Flickr", () => {
-    expect(cleanAuthor("https://www.flickr.com/people/zanaguara/")).toBe("zanaguara (Flickr)");
+    expect(cleanAuthor("https://www.flickr.com/people/zanaguara/")).toBe(
+      "zanaguara (Flickr)",
+    );
     expect(cleanAuthor("Aleksandrs Timofejev…")).toBe("Aleksandrs Timofejev");
     expect(cleanAuthor(null)).toBeNull();
   });
