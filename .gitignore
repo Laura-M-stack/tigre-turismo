@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Binario local para convertir imágenes a WebP (no se versiona)
+tools/webp/cwebp.exe
