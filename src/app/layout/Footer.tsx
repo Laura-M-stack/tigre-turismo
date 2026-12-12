@@ -67,7 +67,7 @@ export default function Footer() {
             Diseño y desarrollo:{" "}
             <a
               className="underline-offset-2 hover:text-white hover:underline"
-              href="https://www.linkedin.com/in/laura-moyano-h/"
+              href="https://laura-moyano-web.pages.dev/?utm_source=demo&utm_medium=pie&utm_campaign=tigre-turismo"
               target="_blank"
               rel="noopener noreferrer"
             >
