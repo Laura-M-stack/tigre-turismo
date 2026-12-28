@@ -59,7 +59,7 @@ export default function ComoLlegar() {
           <p className="text-sm font-medium uppercase tracking-[0.14em] text-brick-600">Cómo llegar</p>
           <h1 className="mt-3 text-4xl sm:text-5xl">Llegar es la parte fácil</h1>
           <p className="mt-3 max-w-xl text-lg text-ink-soft">
-            Tigre está unos 30 km al norte de la Ciudad de Buenos Aires. Una vez ahí, lo principal se recorre
+            Tigre está a unos 30 km al norte de la Ciudad de Buenos Aires. Una vez ahí, lo principal se recorre
             caminando junto al río.
           </p>
         </div>
