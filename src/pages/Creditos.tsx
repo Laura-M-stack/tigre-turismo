@@ -13,8 +13,8 @@ export default function Creditos() {
       <p className="text-sm font-medium uppercase tracking-[0.14em] text-brick-600">Créditos</p>
       <h1 className="mt-3 text-4xl">Fotos y licencias</h1>
       <p className="mt-3 max-w-2xl text-ink-soft">
-        La foto de portada es de Laura Moyano. El resto proviene de Wikimedia Commons, publicadas por sus
-        autores con licencias libres. Cada foto enlaza a su página original, donde está la licencia completa.
+        La foto de portada es de Laura Moyano. Las demás vienen de Wikimedia Commons, donde sus autores las
+        publicaron con licencias libres. Cada foto enlaza a su página original, donde está la licencia completa.
         Cuando no hay una foto libre del lugar exacto, la guía muestra un panel sin foto en vez de usar una
         imagen de otro sitio.
       </p>

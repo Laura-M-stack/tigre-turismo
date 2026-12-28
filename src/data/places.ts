@@ -24,7 +24,7 @@ export const places: Place[] = [
         id: "puerto-de-frutos-horario",
         title: "Horario ideal",
         description:
-          "Si vas un fin de semana, conviene llegar antes de las 11 hs para recorrer con más tranquilidad y evitar las horas de mayor afluencia.",
+          "Si vas un fin de semana, conviene llegar antes de las 11 h para recorrer con más tranquilidad y evitar las horas de mayor afluencia.",
       },
       {
         id: "puerto-de-frutos-pagos",
@@ -42,7 +42,7 @@ export const places: Place[] = [
         id: "puerto-de-frutos-comer",
         title: "Para comer",
         description:
-          "Si querés evitar filas, almorzá temprano o después de las 15 hs. También hay opciones para picar mientras recorrés los puestos.",
+          "Si querés evitar filas, almorzá temprano o después de las 15 h. También hay opciones para picar mientras recorrés los puestos.",
       },
     ],
     zone: "Puerto de Frutos",
@@ -162,7 +162,7 @@ export const places: Place[] = [
       "El Museo de Arte Tigre funciona en el antiguo edificio del Tigre Club, inaugurado en 1912, una construcción emblemática que simboliza el auge turístico y social de Tigre a comienzos del siglo XX.",
       "Su arquitectura de estilo ecléctico, con influencias italianas y francesas, lo convierte en uno de los edificios más reconocibles de la ciudad.",
       "El museo se dedica principalmente al arte argentino, con un enfoque especial en el arte figurativo de los siglos XIX y XX.",
-      "Su colección permanente incluye obras de destacados artistas nacionales, ofreciendo una visión amplia del desarrollo del arte en Argentina durante esos períodos.",
+      "Su colección permanente incluye obras de destacados artistas nacionales y ofrece una visión amplia del desarrollo del arte en Argentina durante esos períodos.",
       "El recorrido incluye salones y galerías en dos niveles, con una propuesta cuidada y una experiencia visual enriquecedora.",
     ],
     duration: "1-2h",
@@ -231,7 +231,7 @@ export const places: Place[] = [
         id: "reconquista-edificio",
         title: "El edificio",
         description:
-          "Tomate un momento para recorrer la casona: el entorno y la arquitectura también hacen parte de la experiencia.",
+          "Tomate un momento para recorrer la casona: el entorno y la arquitectura también forman parte de la experiencia.",
       },
       {
         id: "reconquista-plan-combinado",
@@ -409,7 +409,7 @@ export const places: Place[] = [
         id: "clubes-remo-fotos",
         title: "Fotos",
         description:
-          "La arquitectura y el río dan muy buenas fotos. Atardecer suele ser el mejor momento por la luz.",
+          "La arquitectura y el río dan muy buenas fotos. El atardecer suele ser el mejor momento por la luz.",
       },
       {
         id: "clubes-remo-caminata",
@@ -618,7 +618,7 @@ export const places: Place[] = [
     category: "naturaleza",
     shortDescription: "Reserva privada con senderos y actividades.",
     longDescription: [
-      "El Area Natural Monte Blanco es una reserva privada orientada a la conservación y educación ambiental.",
+      "El Área Natural Monte Blanco es una reserva privada orientada a la conservación y educación ambiental.",
       "Ofrece senderos guiados y actividades que permiten conocer la flora y fauna característica del Delta.",
       "Al ser un espacio gestionado de forma privada, requiere reserva previa y suele ofrecer experiencias más personalizadas.",
       "Es una buena opción para quienes buscan un contacto más profundo con la naturaleza y propuestas educativas.",
@@ -737,7 +737,7 @@ export const places: Place[] = [
         id: "kayak-delta-experiencia",
         title: "Nivel de esfuerzo",
         description:
-          "Suele ser esfuerzo moderado: ideal si querés actividad física y naturaleza en el mismo plan.",
+          "Suele pedir un esfuerzo moderado: ideal si querés actividad física y naturaleza en el mismo plan.",
       },
     ],
     tags: ["aventura", "deporte", "naturaleza"],
@@ -780,7 +780,7 @@ export const places: Place[] = [
         id: "restaurantes-rio-precio",
         title: "Presupuesto",
         description:
-          "Hay opciones para diferentes presupuestos: revisá cartas/menús antes si querés ajustar gastos.",
+          "Hay opciones para diferentes presupuestos: revisá las cartas antes si querés ajustar gastos.",
       },
       {
         id: "restaurantes-rio-plan-combinado",
